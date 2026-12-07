@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saruba Alimentos | Café de Veracruz para toda la República</title>
+<meta name="description" content="Café de Veracruz (Zongolica y Córdoba): tostado medio y oscuro, descafeinado, verde Prima Lavado y Robusta. Distribución a toda la República. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#021F11">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Saruba Alimentos">
+<meta property="og:title" content="Saruba Alimentos | Café de Veracruz para toda la República">
+<meta property="og:description" content="Café de Zongolica y Córdoba, Veracruz: tostado medio, tostado oscuro, descafeinado, verde Prima Lavado y Robusta verde. Cotiza por WhatsApp.">
+<meta property="og:image" content="assets/img/003-whatsapp-image-20261204-182534.jpg">
+<meta property="og:image:alt" content="Café tostado en grano dentro de una bolsa abierta, de Saruba Alimentos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Saruba Alimentos | Café de Veracruz para toda la República">
+<meta name="twitter:description" content="Café de Zongolica y Córdoba, Veracruz, distribuido a toda la República. Cotiza por WhatsApp.">
+<meta name="twitter:image" content="assets/img/003-whatsapp-image-20261204-182534.jpg">
+
+<!-- El estado "js" activa los estados iniciales de las animaciones; sin JS todo queda visible. -->
+<script>
+document.documentElement.classList.add('js');
+/* Respaldos: si el script principal no arranca, nada queda oculto. */
+setTimeout(function(){ if(!window.__sb){ document.documentElement.classList.add('is-ready','reveal-all'); } }, 3200);
+setTimeout(function(){ document.documentElement.classList.add('is-ready'); }, 3000);
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Saruba Alimentos",
+  "description": "Distribuidora de café de Zongolica y Córdoba, Veracruz, a toda la República Mexicana. Opera desde 2020 desde Monterrey.",
+  "telephone": "+528135861341",
+  "image": "assets/logo.png",
+  "address": { "@type": "PostalAddress", "addressLocality": "Monterrey", "addressRegion": "Nuevo León", "addressCountry": "MX" },
+  "areaServed": "México",
+  "sameAs": ["https://www.instagram.com/cafesaruba/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿De dónde es el café?", "acceptedAnswer": { "@type": "Answer", "text": "Nuestro café es de Zongolica y Córdoba, Veracruz." } },
+    { "@type": "Question", "name": "¿Qué cafés manejan?", "acceptedAnswer": { "@type": "Answer", "text": "Café en grano tostado medio, tostado oscuro, descafeinado, café verde Prima Lavado y Robusta verde." } },
+    { "@type": "Question", "name": "¿Distribuyen a toda la República?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, distribuimos a toda la República Mexicana." } },
+    { "@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": { "@type": "Answer", "text": "El negocio y la bodega están en Monterrey, Nuevo León; la finca está en Veracruz." } },
+    { "@type": "Question", "name": "¿Cómo hago un pedido?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp, de 8 a. m. a 8 p. m., y te cotizamos." } },
+    { "@type": "Question", "name": "¿Desde cuándo operan?", "acceptedAnswer": { "@type": "Answer", "text": "Operamos desde 2020." } }
+  ]
+}
+</script>
+</head>
+
+<body>
+<!-- Símbolos SVG reutilizables: grano de café -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="gShade" cx="35%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".32"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".45"/>
+    </radialGradient>
+    <symbol id="grano" viewBox="0 0 200 140">
+      <ellipse cx="100" cy="70" rx="92" ry="62" fill="currentColor"/>
+      <ellipse cx="100" cy="70" rx="92" ry="62" fill="url(#gShade)"/>
+      <path d="M14 72 C50 52 78 92 108 68 S158 50 186 66" fill="none" stroke="#120904" stroke-width="9" stroke-linecap="round" stroke-opacity=".85"/>
+    </symbol>
+    <symbol id="wa-ico" viewBox="0 0 24 24">
+      <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/>
+      <path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ CARGADOR «SURCOS» ============ -->
+<div class="loader" id="loader" role="status" aria-live="polite" aria-label="Cargando Saruba Alimentos">
+  <div class="ld-half ld-half--a"></div>
+  <div class="ld-half ld-half--b"></div>
+  <svg class="ld-furrows" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g stroke="#05723A" stroke-opacity=".12" stroke-width="1.5" fill="none">
+      <path d="M200 160 L-60 420"/><path d="M200 160 L10 420"/><path d="M200 160 L80 420"/><path d="M200 160 L140 420"/>
+      <path d="M200 160 L200 420"/><path d="M200 160 L260 420"/><path d="M200 160 L320 420"/><path d="M200 160 L390 420"/><path d="M200 160 L460 420"/>
+    </g>
+  </svg>
+  <div class="ld-core">
+    <div class="ld-logo"><div class="ld-logo__clip"><img src="assets/logo.png" width="160" height="159" alt="Saruba Alimentos"></div></div>
+    <div class="ld-bar" aria-hidden="true"><i id="ldBar"></i></div>
+    <p class="ld-txt">Preparando tu café · <b id="ldPct">0</b> %</p>
+  </div>
+</div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="halo" id="halo" aria-hidden="true"><span>Ver</span></div>
+
+<!-- ============ CABECERA ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="#inicio" aria-label="Saruba Alimentos, ir al inicio">
+      <span class="seal"><img src="assets/logo.png" width="48" height="48" alt=""></span>
+      <span class="brand__t">SARUBA <em>ALIMENTOS</em></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#ruta">La ruta</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#tostado">Tostado</a>
+      <a href="#grano">Grano a la vista</a>
+      <a href="#pedido">Cómo pedir</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--p btn--s wa hdr__cta" href="#contacto" data-msg="Hola, quiero información sobre su café.">Quiero mi café</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__panel">
+    <nav class="menu__nav" aria-label="Menú móvil">
+      <a href="#ruta" style="--i:0">La ruta</a>
+      <a href="#catalogo" style="--i:1">Catálogo</a>
+      <a href="#tostado" style="--i:2">Tostado</a>
+      <a href="#grano" style="--i:3">Grano a la vista</a>
+      <a href="#pedido" style="--i:4">Cómo pedir</a>
+      <a href="#contacto" style="--i:5">Contacto</a>
+    </nav>
+    <a class="btn btn--p wa menu__wa" href="#contacto" data-msg="Hola, quiero información sobre su café." style="--i:6">Quiero mi café por WhatsApp</a>
+  </div>
+</div>
+
+<main>
+<!-- ============ 1 · HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="sky"></div>
+    <div class="sun"></div>
+    <div class="loma loma--1"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#03331C" d="M0 120 C160 60 300 70 460 110 C640 150 760 40 960 60 C1140 80 1260 130 1440 90 L1440 200 L0 200Z"/></svg></div>
+    <div class="loma loma--2"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#042a18" d="M0 140 C200 90 340 150 540 120 C720 90 860 30 1040 80 C1200 120 1320 100 1440 130 L1440 200 L0 200Z"/></svg></div>
+    <div class="loma loma--3"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#05723A" d="M0 160 C180 120 320 170 520 150 C720 130 900 100 1080 140 C1240 170 1340 150 1440 160 L1440 200 L0 200Z"/></svg></div>
+    <div class="field-wrap"><div class="field"><i class="field__shine"></i></div></div>
+    <canvas class="parts" id="parts"></canvas>
+  </div>
+
+  <div class="hero__in wrap" id="heroIn">
+    <div class="hero__txt">
+      <p class="chip" data-in style="--d:.05"><span class="dot"></span>Saruba Alimentos · Desde 2020</p>
+      <h1 id="h1" class="h1">
+        <span class="ln"><span class="w" style="--i:0"><span>Café</span></span> <span class="w" style="--i:1"><span>de</span></span> <span class="w" style="--i:2"><span>Veracruz,</span></span></span>
+        <span class="ln"><span class="w" style="--i:3"><span class="acc shine">del surco</span></span></span>
+        <span class="ln"><span class="w" style="--i:4"><span>directo</span></span> <span class="w" style="--i:5"><span>a</span></span> <span class="w" style="--i:6"><span>tu</span></span> <span class="w" style="--i:7"><span>taza.</span></span></span>
+      </h1>
+      <p class="lead" data-in style="--d:.55">Distribuimos café de Zongolica y Córdoba —tostado medio, tostado oscuro, descafeinado, verde Prima Lavado y Robusta verde— a toda la República.</p>
+      <div class="ctas" data-in style="--d:.7">
+        <a class="btn btn--p btn--pulse wa" href="#contacto" data-msg="Hola, quiero información sobre su café.">Quiero mi café ahora <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn--g" href="#catalogo">Ver los 5 cafés</a>
+      </div>
+      <ul class="trust" data-in style="--d:.85">
+        <li>Toda la República</li>
+        <li>WhatsApp de 8 a. m. a 8 p. m.</li>
+        <li>Desde Monterrey, N. L.</li>
+      </ul>
+    </div>
+
+    <div class="hero__vis" data-in style="--d:.4">
+      <div class="fan" id="fan">
+        <figure class="fc fc--l">
+          <div class="fc__f" style="--ph:-1.5s"><div class="fc__img"><img src="assets/img/006-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Café verde Prima Lavado sobre un plato gris" style="object-position:50% 60%" loading="eager"></div><figcaption class="tag">Verde Prima Lavado</figcaption></div>
+        </figure>
+        <figure class="fc fc--r">
+          <div class="fc__f" style="--ph:-3s"><div class="fc__img"><img src="assets/img/008-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Mano sosteniendo granos de café verde sobre tela de yute" style="object-position:50% 40%" loading="eager"></div><figcaption class="tag">Córdoba</figcaption></div>
+        </figure>
+        <figure class="fc fc--c">
+          <div class="fc__f" style="--ph:0s"><div class="fc__img"><img src="assets/img/003-whatsapp-image-20261204-182534.jpg" width="700" height="980" alt="Café tostado en grano dentro de una bolsa abierta" style="object-position:50% 45%" fetchpriority="high"></div><figcaption class="tag">Zongolica</figcaption></div>
+        </figure>
+      </div>
+
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="ringP" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
+          <text><textPath href="#ringP" textLength="284" lengthAdjust="spacing">CAFÉ DE ZONGOLICA · CAFÉ DE CÓRDOBA · DESDE 2020 ·</textPath></text></svg>
+        <span class="seal"><img src="assets/logo.png" width="48" height="48" alt=""></span>
+      </div>
+
+      <div class="g3d" id="g3dBox" aria-hidden="true">
+        <svg class="g3d__svg" viewBox="0 0 200 140" style="color:#4a2a18"><use href="#grano"/></svg>
+        <canvas id="grano3d"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <a class="scrollhint" href="#ruta" aria-label="Bajar a la siguiente sección"><i><b></b></i><span>Desliza para cosechar</span></a>
+</section>
+
+<div class="marq" aria-hidden="true">
+  <div class="marq__track" id="marqTrack">
+    <div class="marq__set"><span>Tostado medio ✦</span><span>Tostado oscuro ✦</span><span>Descafeinado ✦</span><span>Verde Prima Lavado ✦</span><span>Robusta verde ✦</span><span>Zongolica ✦</span><span>Córdoba ✦</span><span>Toda la República ✦</span><span>Tostado medio ✦</span><span>Tostado oscuro ✦</span><span>Descafeinado ✦</span><span>Verde Prima Lavado ✦</span><span>Robusta verde ✦</span><span>Zongolica ✦</span><span>Córdoba ✦</span><span>Toda la República ✦</span></div>
+    <div class="marq__set"><span>Tostado medio ✦</span><span>Tostado oscuro ✦</span><span>Descafeinado ✦</span><span>Verde Prima Lavado ✦</span><span>Robusta verde ✦</span><span>Zongolica ✦</span><span>Córdoba ✦</span><span>Toda la República ✦</span><span>Tostado medio ✦</span><span>Tostado oscuro ✦</span><span>Descafeinado ✦</span><span>Verde Prima Lavado ✦</span><span>Robusta verde ✦</span><span>Zongolica ✦</span><span>Córdoba ✦</span><span>Toda la República ✦</span></div>
+  </div>
+</div>
+
+<!-- ============ 2 · LA RUTA DEL GRANO ============ -->
+<section class="ruta sec sec--flat" id="ruta" aria-labelledby="ruta-h">
+  <div class="stage ruta__stage">
+    <div class="wrap ruta__grid">
+      <div class="ruta__txt">
+        <p class="eyebrow" data-reveal>01 · La ruta del grano</p>
+        <h2 id="ruta-h" data-reveal style="--d:.08">Del surco veracruzano a <span class="acc">tu puerta</span>.</h2>
+        <div class="steps" id="rutaSteps">
+          <div class="step" data-i="0"><h3>Origen · Zongolica y Córdoba, Veracruz</h3><p>La finca está en Veracruz. De ahí sale el café que distribuimos: de la sierra de Zongolica y de la región de Córdoba.</p></div>
+          <div class="step" data-i="1"><h3>Bodega · Monterrey</h3><p>Desde 2020 operamos desde Monterrey: aquí tenemos la bodega del café y atendemos tu pedido.</p></div>
+          <div class="step" data-i="2"><h3>Destino · Toda la República</h3><p>Distribuimos a todo México: a tu cafetería, tu tostador, tu tienda o tu casa.</p></div>
+          <div class="step" data-i="3"><h3>Próximamente: café de Chiapas</h3><p>Estamos sumando café de Chiapas a la ruta.</p></div>
+        </div>
+        <ol class="dots" id="rutaDots" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+        <a class="btn btn--p wa ruta__cta" href="#contacto" data-msg="Hola, quiero que la ruta de Saruba llegue a mi ciudad.">Quiero que esta ruta llegue a mi ciudad <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="ruta__map" role="img" aria-label="Mapa estilizado: del origen en Zongolica y Córdoba, Veracruz, hasta Monterrey y de ahí a toda la República">
+        <svg viewBox="0 0 600 760" id="rutaSvg" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <pattern id="dotsP" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#05723A" fill-opacity=".22"/></pattern>
+          </defs>
+          <rect width="600" height="760" fill="url(#dotsP)"/>
+          <g stroke="#05723A" stroke-opacity=".25" stroke-dasharray="3 7" fill="none"><path d="M0 200H600"/><path d="M0 420H600"/><path d="M0 620H600"/></g>
+          <g id="fanLines" stroke="#05723A" stroke-opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <path d="M250 150 Q130 120 30 70"/><path d="M250 150 Q170 70 110 20"/><path d="M250 150 Q240 70 230 12"/><path d="M250 150 Q310 70 350 15"/><path d="M250 150 Q400 100 470 40"/><path d="M250 150 Q470 160 560 100"/><path d="M250 150 Q480 230 580 210"/>
+          </g>
+          <g id="fanLabel"><rect x="372" y="128" width="170" height="30" rx="15" fill="#F2610F"/><text x="457" y="148" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#1C120C">Toda la República</text></g>
+          <path id="chiapasLine" d="M440 545 C380 640 200 640 130 690" fill="none" stroke="#B8420A" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <path id="rutaBase" d="M380 610 C400 580 430 570 440 545 C470 470 300 400 290 300 C280 230 260 190 250 150" fill="none" stroke="#05723A" stroke-opacity=".14" stroke-width="6" stroke-linecap="round"/>
+          <path id="rutaPath" d="M380 610 C400 580 430 570 440 545 C470 470 300 400 290 300 C280 230 260 190 250 150" fill="none" stroke="#05723A" stroke-width="6" stroke-linecap="round"/>
+          <g class="node node--c"><circle cx="380" cy="610" r="9" fill="#FFFBF3" stroke="#05723A" stroke-width="4"/><text x="362" y="632" text-anchor="end" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17" fill="#12251A">Zongolica</text><text x="362" y="650" text-anchor="end" font-family="Manrope,sans-serif" font-size="12" fill="#4B5A4F">Veracruz</text></g>
+          <g class="node node--c"><circle cx="440" cy="545" r="9" fill="#FFFBF3" stroke="#05723A" stroke-width="4"/><text x="458" y="540" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17" fill="#12251A">Córdoba</text><text x="458" y="558" font-family="Manrope,sans-serif" font-size="12" fill="#4B5A4F">Veracruz</text></g>
+          <g class="node node--m"><circle class="pulse p1" cx="250" cy="150" r="12" fill="none" stroke="#F2610F" stroke-width="2"/><circle class="pulse p2" cx="250" cy="150" r="12" fill="none" stroke="#F2610F" stroke-width="2"/><circle cx="250" cy="150" r="11" fill="#F2610F"/><text x="250" y="188" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="19" fill="#12251A">Monterrey</text></g>
+          <g class="node node--ch"><circle cx="130" cy="690" r="8" fill="none" stroke="#B8420A" stroke-width="3" stroke-dasharray="3 4"/><text x="130" y="718" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="13" fill="#B8420A">Chiapas · próximamente</text></g>
+          <g id="rutaDot"><circle r="18" fill="#F2610F" fill-opacity=".25"/><circle r="8" fill="#F2610F"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · CATÁLOGO ============ -->
+<section class="cat sec" id="catalogo" aria-labelledby="cat-h" style="--bg:var(--papel)">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="stage cat__stage">
+    <div class="wrap cat__head">
+      <p class="eyebrow" data-reveal>02 · Catálogo</p>
+      <h2 id="cat-h" data-reveal style="--d:.08">Cinco formas de llevarte <span class="acc">Veracruz</span>.</h2>
+      <p class="sub" data-reveal style="--d:.16">Elige el tuyo y cotízalo por WhatsApp en un minuto.</p>
+    </div>
+    <div class="cat__viewport" id="catView">
+      <div class="cat__track" id="catTrack">
+        <article class="card" data-halo>
+          <img class="card__img" src="assets/img/004-whatsapp-image-20261204-182535.jpg" width="600" height="840" alt="Café tostado medio en grano dentro de una bolsa transparente" style="object-position:50% 55%" loading="lazy">
+          <span class="card__n" aria-hidden="true">01</span>
+          <div class="card__b"><h3>Tostado medio</h3><p>Café en grano tostado medio. Equilibrado y fácil de querer: el de todos los días.</p>
+            <ul class="chips"><li>En grano</li><li>Tostado medio</li></ul>
+            <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero cotizar: Tostado medio">Cotizar tostado medio <span class="arr" aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="card" data-halo>
+          <img class="card__img" src="assets/img/003-whatsapp-image-20261204-182534.jpg" width="700" height="980" alt="Café tostado oscuro en grano dentro de una bolsa abierta" style="object-position:50% 45%" loading="lazy">
+          <span class="card__n" aria-hidden="true">02</span>
+          <div class="card__b"><h3>Tostado oscuro</h3><p>Café en grano tostado oscuro. Cuerpo intenso y carácter de sobra.</p>
+            <ul class="chips"><li>En grano</li><li>Tostado oscuro</li></ul>
+            <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero cotizar: Tostado oscuro">Cotizar tostado oscuro <span class="arr" aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="card card--deca" data-halo>
+          <div class="deca" aria-hidden="true">
+            <svg class="deca__ring" viewBox="0 0 120 120"><defs><path id="ringD" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs><text><textPath href="#ringD" textLength="284" lengthAdjust="spacing">SIN CAFEÍNA · SIN CAFEÍNA · SIN CAFEÍNA ·</textPath></text></svg>
+            <svg class="deca__g" viewBox="0 0 200 140" style="color:#6B3A1F"><use href="#grano"/></svg>
+          </div>
+          <span class="card__n" aria-hidden="true">03</span>
+          <div class="card__b"><h3>Café descafeinado</h3><p>Todo el ritual de la taza, sin la cafeína.</p>
+            <ul class="chips"><li>Sin cafeína</li></ul>
+            <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero cotizar: Descafeinado">Cotizar descafeinado <span class="arr" aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="card" data-halo>
+          <img class="card__img" src="assets/img/006-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Café verde Prima Lavado sobre un plato gris" style="object-position:50% 60%" loading="lazy">
+          <span class="card__n" aria-hidden="true">04</span>
+          <div class="card__b"><h3>Verde Prima Lavado</h3><p>Café verde Prima Lavado: para quien tuesta a su manera.</p>
+            <ul class="chips"><li>Grano verde</li></ul>
+            <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero cotizar: Verde Prima Lavado">Cotizar café verde <span class="arr" aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="card" data-halo>
+          <img class="card__img" src="assets/img/017-whatsapp-image-20261204-182849.jpg" width="800" height="600" alt="Bolsas de muestra de café verde sobre una báscula, una rotulada Robusta" style="object-position:12% 35%" loading="lazy">
+          <span class="card__n" aria-hidden="true">05</span>
+          <div class="card__b"><h3>Robusta verde</h3><p>Robusta verde: cuerpo y crema para tus mezclas.</p>
+            <ul class="chips"><li>Grano verde</li><li>Robusta</li></ul>
+            <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero cotizar: Robusta verde">Cotizar Robusta <span class="arr" aria-hidden="true">→</span></a></div>
+        </article>
+      </div>
+    </div>
+    <ol class="cat__dots" id="catDots" aria-hidden="true"><li class="on"></li><li></li><li></li><li></li><li></li></ol>
+  </div>
+</section>
+
+<!-- ============ 4 · TOSTÓMETRO ============ -->
+<section class="tos" id="tostado" aria-labelledby="tos-h">
+  <div class="stage tos__stage" id="tosStage">
+    <div class="tos__bgg" aria-hidden="true"><svg id="tosBig" viewBox="0 0 200 140" style="color:#8A9A5B"><use href="#grano"/></svg></div>
+    <div class="wrap tos__grid">
+      <div class="tos__frame">
+        <div class="tos__imgs">
+          <div class="tl tl--0"><img src="assets/img/006-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Café verde sin tostar sobre un plato" style="object-position:50% 60%" loading="lazy"></div>
+          <div class="tl tl--1" id="tlMed"><div class="clip"><img src="assets/img/004-whatsapp-image-20261204-182535.jpg" width="600" height="840" alt="Café tostado medio en grano" style="object-position:50% 55%" loading="lazy"></div></div>
+          <div class="tl tl--2" id="tlDark"><div class="clip"><img src="assets/img/003-whatsapp-image-20261204-182534.jpg" width="700" height="980" alt="Café tostado oscuro en grano" style="object-position:50% 45%" loading="lazy"></div></div>
+        </div>
+        <div class="thermo" aria-hidden="true"><i id="thermoFill"></i></div>
+        <span class="tos__label" id="tosLabel">Verde</span>
+      </div>
+      <div class="tos__ui">
+        <p class="eyebrow light">03 · Tostómetro</p>
+        <h2 id="tos-h">Elige tu <span class="acc">punto de tueste</span>.</h2>
+        <div class="tos__sts" id="tosSts">
+          <div class="tst on" data-s="0"><p>Grano verde Prima Lavado y Robusta verde: el lienzo en blanco para tu tostador.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero café verde (Prima Lavado / Robusta verde).">Quiero café verde <span class="arr" aria-hidden="true">→</span></a></div>
+          <div class="tst" data-s="1"><p>Tostado medio: equilibrio y una taza amable para todos.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero tostado medio.">Quiero tostado medio <span class="arr" aria-hidden="true">→</span></a></div>
+          <div class="tst" data-s="2"><p>Tostado oscuro: cuerpo profundo, notas intensas y mucho carácter.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero tostado oscuro.">Quiero tostado oscuro <span class="arr" aria-hidden="true">→</span></a></div>
+        </div>
+        <div class="slider" id="tosSlider" role="slider" tabindex="0" aria-label="Punto de tueste" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" aria-valuetext="Verde">
+          <div class="slider__track"><i class="slider__fill" id="sliderFill"></i></div>
+          <span class="slider__thumb" id="sliderThumb"></span>
+        </div>
+        <div class="slider__labels"><button type="button" data-stop="0">Verde</button><button type="button" data-stop="1">Medio</button><button type="button" data-stop="2">Oscuro</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 · CIFRAS ============ -->
+<section class="cif sec" id="cifras" aria-labelledby="cif-h" style="--bg:var(--verde-profundo)">
+  <div class="sec__bg" aria-hidden="true">
+    <svg class="cif__furrows" viewBox="0 0 800 400" preserveAspectRatio="none"><g stroke="#F7F1E3" stroke-width="1.5" fill="none"><path d="M400 0 L-200 400"/><path d="M400 0 L0 400"/><path d="M400 0 L200 400"/><path d="M400 0 L400 400"/><path d="M400 0 L600 400"/><path d="M400 0 L800 400"/><path d="M400 0 L1000 400"/></g></svg>
+  </div>
+  <div class="cif__g" aria-hidden="true" id="cifG"><svg viewBox="0 0 200 140" style="color:#4a2a18"><use href="#grano"/></svg></div>
+  <div class="wrap">
+    <p class="eyebrow light" data-reveal>Saruba en cifras</p>
+    <h2 id="cif-h" class="vh">Saruba en cifras</h2>
+    <div class="cells">
+      <div class="cell" data-reveal style="--d:0"><i class="cell__l"></i><p class="num"><span data-count="2020">2020</span></p><p class="cell__t">Operando desde</p></div>
+      <div class="cell" data-reveal style="--d:.1"><i class="cell__l"></i><p class="num"><span data-count="5">5</span></p><p class="cell__t">Cafés en el catálogo</p></div>
+      <div class="cell" data-reveal style="--d:.2"><i class="cell__l"></i><p class="num"><span data-count="2">2</span></p><p class="cell__t">Orígenes veracruzanos: Zongolica y Córdoba</p></div>
+      <div class="cell" data-reveal style="--d:.3"><i class="cell__l"></i><p class="num num--w">Toda la República</p><p class="cell__t">Cobertura de distribución</p></div>
+    </div>
+    <p class="cif__more" data-reveal>Y viene más: café de Chiapas, <a href="#chiapas">muy pronto</a>.</p>
+  </div>
+</section>
+
+<!-- ============ 6 · GRANO A LA VISTA ============ -->
+<section class="gv sec" id="grano" aria-labelledby="gv-h" style="--bg:var(--crema)">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="gv__head">
+      <p class="eyebrow" data-reveal>04 · Grano a la vista</p>
+      <h2 id="gv-h" data-reveal style="--d:.08">Aquí no hay secretos: <span class="acc">míralo de cerca</span>.</h2>
+      <p class="sub" data-reveal style="--d:.16">Sacos, bolsas, báscula y grano de verdad. Esto es lo que manejamos, tal cual.</p>
+    </div>
+    <div class="gv__grid">
+      <div class="lupa-w" data-reveal="left">
+        <div class="lupa" id="lupa">
+          <img src="assets/img/008-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Mano sosteniendo granos de café verde sobre tela de yute" style="object-position:50% 40%" loading="lazy">
+          <div class="lens" id="lens" aria-hidden="true"><img src="assets/img/008-whatsapp-image-20261204-182758.jpg" alt="" loading="lazy"></div>
+        </div>
+        <p class="lupa__cap">Pasa el cursor o desliza el dedo.</p>
+      </div>
+      <div class="bento">
+        <figure class="tile t1" data-reveal="clip" data-par="1"><div class="clip"><img src="assets/img/005-whatsapp-image-20261204-182535.jpg" width="900" height="600" alt="Sacos con café verde apilados en la bodega" style="object-position:20% 40%" loading="lazy"><i class="ov"></i></div><figcaption class="tag">Café verde en saco</figcaption></figure>
+        <figure class="tile t2" data-reveal="clip" data-par="-1" style="--d:.1"><div class="clip"><img src="assets/img/017-whatsapp-image-20261204-182849.jpg" width="800" height="600" alt="Bolsas de muestra de café verde pesadas en una báscula" style="object-position:55% 50%" loading="lazy"></div><figcaption class="tag">Pesado en báscula</figcaption></figure>
+        <figure class="tile t3" data-reveal="clip" data-par="-1" style="--d:.15"><div class="clip"><img src="assets/img/015-whatsapp-image-20261204-182800.jpg" width="800" height="600" alt="Café verde en una bolsa de plástico horizontal" loading="lazy"></div><figcaption class="tag">Café verde en bolsa</figcaption></figure>
+        <figure class="tile t4" data-reveal="clip" data-par="1" style="--d:.2"><div class="clip"><img src="assets/img/009-whatsapp-image-20261204-182759.jpg" width="600" height="800" alt="Café verde en una bolsa vertical" style="object-position:50% 30%" loading="lazy"></div><figcaption class="tag">Grano a la vista</figcaption></figure>
+      </div>
+    </div>
+    <div class="gv__cta" data-reveal><a class="btn btn--p wa" href="#contacto" data-msg="Hola, quiero este grano en mi negocio.">Quiero este grano en mi negocio <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 7 · ¿PARA QUIÉN? ============ -->
+<section class="cli sec" id="clientes" aria-labelledby="cli-h" style="--bg:#EFE7D6">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>05 · A tu medida</p>
+    <h2 id="cli-h" data-reveal style="--d:.08">Un café para <span class="acc">cada mesa</span>.</h2>
+    <div class="acord" id="acord">
+      <article class="pan is-active" data-halo>
+        <img src="assets/img/003-whatsapp-image-20261204-182534.jpg" width="700" height="980" alt="Café tostado en grano para cafeterías y restaurantes" style="object-position:50% 45%" loading="lazy">
+        <span class="pan__n">01</span><span class="pan__vt" aria-hidden="true">Cafeterías y restaurantes</span>
+        <div class="pan__b"><h3>Cafeterías y restaurantes</h3><p>Tostado medio y oscuro en grano para tu barra. Armamos tu pedido por WhatsApp.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero café para mi cafetería o restaurante.">Quiero café para mi cafetería <span class="arr" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="pan" data-halo>
+        <img src="assets/img/006-whatsapp-image-20261204-182758.jpg" width="600" height="800" alt="Café verde Prima Lavado para tostadores" style="object-position:50% 60%" loading="lazy">
+        <span class="pan__n">02</span><span class="pan__vt" aria-hidden="true">Tostadores y emprendedores</span>
+        <div class="pan__b"><h3>Tostadores y emprendedores</h3><p>Café verde Prima Lavado y Robusta verde para que tuestes tu propio perfil.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero café verde para tostar.">Quiero café verde para tostar <span class="arr" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="pan" data-halo>
+        <img src="assets/img/005-whatsapp-image-20261204-182535.jpg" width="900" height="600" alt="Sacos de café verde para tiendas y distribuidores" style="object-position:20% 40%" loading="lazy"><i class="ov"></i>
+        <span class="pan__n">03</span><span class="pan__vt" aria-hidden="true">Tiendas y distribuidores</span>
+        <div class="pan__b"><h3>Tiendas y distribuidores</h3><p>Distribuimos a toda la República. Cuéntanos tu volumen y hablamos.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero surtir mi tienda con café Saruba.">Quiero surtir mi tienda <span class="arr" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="pan" data-halo>
+        <img src="assets/img/004-whatsapp-image-20261204-182535.jpg" width="600" height="840" alt="Café en grano para casa y oficina" style="object-position:50% 55%" loading="lazy">
+        <span class="pan__n">04</span><span class="pan__vt" aria-hidden="true">Casa y oficina</span>
+        <div class="pan__b"><h3>Casa y oficina</h3><p>Café en grano tostado o descafeinado para tus mañanas.</p><a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero mi café de Veracruz para casa u oficina.">Quiero mi café de Veracruz <span class="arr" aria-hidden="true">→</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · CÓMO PEDIR ============ -->
+<section class="ped sec" id="pedido" aria-labelledby="ped-h" style="--bg:var(--crema)">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="wrap ped__grid">
+    <div class="ped__side">
+      <p class="eyebrow" data-reveal>06 · Cómo pedir</p>
+      <h2 id="ped-h" data-reveal style="--d:.08">Cuatro pasos y <span class="acc">tu café en camino</span>.</h2>
+      <svg class="ped__line" viewBox="0 0 40 300" preserveAspectRatio="none" aria-hidden="true"><path id="pedLine" d="M20 0 C2 40 38 70 20 110 S2 180 20 220 S38 260 20 300" fill="none" stroke="#05723A" stroke-width="4" stroke-linecap="round"/></svg>
+      <a class="btn btn--p wa ped__cta" href="#contacto" data-msg="Estoy listo, empecemos: quiero hacer un pedido de café.">Estoy listo, empecemos <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <ol class="ped__steps" id="pedSteps">
+      <li class="pstep" data-reveal><span class="pstep__n" aria-hidden="true">1</span><div><h3>Escríbenos</h3><p>Un WhatsApp de 8 a. m. a 8 p. m.; sin formularios eternos.</p></div></li>
+      <li class="pstep" data-reveal><span class="pstep__n" aria-hidden="true">2</span><div><h3>Elige tu café</h3><p>Tostado medio, tostado oscuro, descafeinado, verde Prima Lavado o Robusta verde.</p></div></li>
+      <li class="pstep" data-reveal><span class="pstep__n" aria-hidden="true">3</span><div><h3>Cuéntanos cuánto necesitas</h3><p>Dinos tu volumen y tu ciudad y te respondemos con tu cotización.</p></div></li>
+      <li class="pstep" data-reveal><span class="pstep__n" aria-hidden="true">4</span><div><h3>Recíbelo en tu ciudad</h3><p>Distribuimos a toda la República.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 9 · CHIAPAS ============ -->
+<section class="chi sec" id="chiapas" aria-labelledby="chi-h" style="--bg:var(--espresso)">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="chi__gs" aria-hidden="true">
+    <svg style="color:#4a2a18;--x:8%;--y:20%;--s:60px;--t:11s"><use href="#grano"/></svg>
+    <svg style="color:#6B3A1F;--x:82%;--y:14%;--s:84px;--t:14s"><use href="#grano"/></svg>
+    <svg style="color:#4a2a18;--x:70%;--y:70%;--s:52px;--t:9s"><use href="#grano"/></svg>
+    <svg style="color:#6B3A1F;--x:18%;--y:74%;--s:90px;--t:15s"><use href="#grano"/></svg>
+    <svg style="color:#4a2a18;--x:46%;--y:12%;--s:40px;--t:10s"><use href="#grano"/></svg>
+    <svg style="color:#6B3A1F;--x:92%;--y:50%;--s:46px;--t:12s"><use href="#grano"/></svg>
+    <svg style="color:#4a2a18;--x:4%;--y:48%;--s:44px;--t:13s"><use href="#grano"/></svg>
+    <svg style="color:#6B3A1F;--x:56%;--y:86%;--s:58px;--t:16s"><use href="#grano"/></svg>
+  </div>
+  <div class="wrap chi__in">
+    <p class="eyebrow ora" data-reveal>Muy pronto</p>
+    <p class="chi__word" id="chiWord" aria-hidden="true">CHIAPAS</p>
+    <h2 id="chi-h" data-reveal>Estamos sumando café de <span class="acc">Chiapas</span> a la ruta.</h2>
+    <p class="sub" data-reveal style="--d:.1">Sé de los primeros en probarlo.</p>
+    <div data-reveal style="--d:.18"><a class="btn btn--p wa" href="#contacto" data-msg="Hola, quiero que me avisen cuando llegue el café de Chiapas.">Avísame cuando llegue <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 10 · PREGUNTAS ============ -->
+<section class="faq sec" id="faq" aria-labelledby="faq-h" style="--bg:var(--papel)">
+  <div class="sec__bg" aria-hidden="true"></div>
+  <div class="wrap faq__grid">
+    <div class="faq__side">
+      <p class="eyebrow" data-reveal>07 · Preguntas</p>
+      <h2 id="faq-h" data-reveal style="--d:.08">Lo que nos <span class="acc">preguntan</span> seguido.</h2>
+      <p class="sub" data-reveal style="--d:.14">¿Otra duda? Escríbenos.</p>
+      <a class="btn btn--p wa" href="#contacto" data-msg="Hola, tengo otra duda sobre su café." data-reveal style="--d:.2">Tengo otra duda, escríbanme <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <div class="faq__list">
+      <details class="q" data-reveal><summary>¿De dónde es el café?</summary><div class="q__a"><div><p>Es café de Zongolica y de Córdoba, Veracruz. La finca está en Veracruz.</p></div></div></details>
+      <details class="q" data-reveal><summary>¿Qué cafés manejan?</summary><div class="q__a"><div><p>Cinco: café en grano tostado medio, tostado oscuro, descafeinado, verde Prima Lavado y Robusta verde. Precios y presentaciones: escríbenos y te cotizamos.</p></div></div></details>
+      <details class="q" data-reveal><summary>¿Distribuyen a toda la República?</summary><div class="q__a"><div><p>Sí. Distribuimos a toda la República Mexicana.</p></div></div></details>
+      <details class="q" data-reveal><summary>¿Dónde están?</summary><div class="q__a"><div><p>Nuestro negocio y la bodega están en Monterrey, Nuevo León. La finca está en Veracruz.</p></div></div></details>
+      <details class="q" data-reveal><summary>¿Cómo hago un pedido?</summary><div class="q__a"><div><p>Por WhatsApp, de 8 a. m. a 8 p. m. Cuéntanos qué café buscas, tu volumen y tu ciudad, y te cotizamos.</p></div></div></details>
+      <details class="q" data-reveal><summary>¿Desde cuándo operan?</summary><div class="q__a"><div><p>Desde 2020.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 · CONTACTO ============ -->
+<section class="con sec" id="contacto" aria-labelledby="con-h" style="--bg:var(--verde-bosque)">
+  <div class="sec__bg" aria-hidden="true"><div class="field-wrap field-wrap--s"><div class="field"><i class="field__shine"></i></div></div></div>
+  <div class="wrap con__grid">
+    <div class="con__info">
+      <p class="eyebrow ora" data-reveal>08 · Contacto</p>
+      <h2 id="con-h" data-reveal style="--d:.08">¿Listo para probar <span class="acc">el café de Veracruz</span>?</h2>
+      <p class="lead" data-reveal style="--d:.14">Cuéntanos qué buscas y seguimos por WhatsApp.</p>
+      <ul class="cards">
+        <li data-reveal style="--d:.1"><a class="gl wa" href="#contacto" data-msg="Hola, quiero información sobre su café."><span class="gl__k">WhatsApp</span><span class="gl__v">228 527 3384</span></a></li>
+        <li data-reveal style="--d:.16"><a class="gl" href="tel:+528135861341"><span class="gl__k">Llamadas</span><span class="gl__v">81 3586 1341</span></a></li>
+        <li data-reveal style="--d:.22"><a class="gl" href="tel:+528123553160"><span class="gl__k">Contacto adicional</span><span class="gl__v">81 2355 3160</span></a></li>
+        <li data-reveal style="--d:.28"><a class="gl" href="https://www.instagram.com/cafesaruba/" target="_blank" rel="noopener"><span class="gl__k">Instagram</span><span class="gl__v">@cafesaruba</span></a></li>
+        <li data-reveal style="--d:.34"><div class="gl"><span class="gl__k">Ubicación</span><span class="gl__v">Monterrey, N. L.</span><span class="gl__s">Negocio y bodega</span></div></li>
+      </ul>
+    </div>
+    <form class="form" id="form" novalidate data-reveal="zoom">
+      <h3 class="form__t">Arma tu pedido</h3>
+      <div class="f"><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required><p class="err" id="e-nombre" role="alert"></p></div>
+      <div class="f"><label for="f-ciudad">Ciudad</label><input id="f-ciudad" name="ciudad" type="text" autocomplete="address-level2"></div>
+      <div class="f"><label for="f-soy">Soy…</label>
+        <select id="f-soy" name="soy"><option value="">Elige una opción</option><option>Cafetería o restaurante</option><option>Tostador</option><option>Tienda o distribuidor</option><option>Casa u oficina</option></select></div>
+      <fieldset class="f f--chips"><legend>Me interesa *</legend>
+        <div class="chk">
+          <label><input type="checkbox" name="cafe" value="Tostado medio"><span>Tostado medio</span></label>
+          <label><input type="checkbox" name="cafe" value="Tostado oscuro"><span>Tostado oscuro</span></label>
+          <label><input type="checkbox" name="cafe" value="Descafeinado"><span>Descafeinado</span></label>
+          <label><input type="checkbox" name="cafe" value="Verde Prima Lavado"><span>Verde Prima Lavado</span></label>
+          <label><input type="checkbox" name="cafe" value="Robusta verde"><span>Robusta verde</span></label>
+        </div><p class="err" id="e-cafe" role="alert"></p></fieldset>
+      <div class="f"><label for="f-cant">Cantidad aproximada</label><input id="f-cant" name="cantidad" type="text" placeholder="Ej. 10 kg al mes"></div>
+      <div class="f"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" rows="3"></textarea></div>
+      <button class="btn btn--p btn--block" id="formBtn" type="submit">Enviar mi pedido por WhatsApp <span class="arr" aria-hidden="true">→</span></button>
+      <p class="form__n" id="formNote">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ 12 · FOOTER ============ -->
+<footer class="ftr">
+  <p class="ftr__mark" aria-hidden="true">SARUBA</p>
+  <div class="wrap ftr__in">
+    <div class="ftr__brand"><span class="seal"><img src="assets/logo.png" width="56" height="56" alt="Logotipo de Saruba Alimentos" loading="lazy"></span>
+      <p>Café de Zongolica y Córdoba, Veracruz. Distribución a toda la República.</p></div>
+    <nav class="ftr__nav" aria-label="Pie de página"><a href="#ruta">La ruta</a><a href="#catalogo">Catálogo</a><a href="#tostado">Tostado</a><a href="#grano">Grano a la vista</a><a href="#pedido">Cómo pedir</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <div class="ftr__r"><a href="https://www.instagram.com/cafesaruba/" target="_blank" rel="noopener">Instagram @cafesaruba</a>
+      <a class="btn btn--p btn--s wa" href="#contacto" data-msg="Hola, quiero información sobre su café.">Hablemos por WhatsApp <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+  <p class="ftr__c">© 2026 Saruba Alimentos</p>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wafab wa" id="wafab" href="#contacto" data-msg="Hola, quiero información sobre su café." aria-label="Escríbenos por WhatsApp">
+  <i class="wafab__r"></i><i class="wafab__r wafab__r--2"></i>
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><use href="#wa-ico"/></svg>
+  <span class="wafab__tip" id="wafabTip">¿Hablamos?</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
